@@ -1,12 +1,15 @@
 # Voice TOPSIS: TOPSIS Analysis of Vocals
 
-## 1. Methodology
+## 1. Overview
 
-<img src="docs/images/architecture.png" width="100%" alt="Methodology: a vocal recording is checked, analysed into vocal criteria, and ranked with TOPSIS">
+<p align="center">
+  <img src="docs/images/input-output.png" width="90%" alt="Input: an audio file. Output: 5 criterion scores with their weights, then a TOPSIS ranking">
+</p>
+
+Give it an audio file of someone singing a song, and it scores the singing on 5 vocal criteria, each from 0 to 100.
+**TOPSIS** combines the weighted scores into one score and ranks the singers.
 
 ## 2. Description
-
-Voice TOPSIS scores a sung recording on several vocal criteria and ranks singers with **TOPSIS**, a multi-criteria decision method.
 
 - **Vocal analysis:**
   - The pitch is tracked every 10 ms (CREPE).
@@ -19,15 +22,13 @@ Voice TOPSIS scores a sung recording on several vocal criteria and ranks singers
   - **Rhythm:** no rushing or dragging.
   - **Steady notes:** long notes held without wobble.
   - **Vibrato:** natural, controlled.
-- **TOPSIS:** the weighted criteria are combined into one score. The weights are global (the same for every contest) and set by the admin. It measures closeness to the ideal singer (100 on every criterion) versus the worst (0 on every criterion).
+- **TOPSIS** (a multi-criteria decision method): the weighted criteria are combined into one score. The weights are global (the same for every contest) and set by the admin. It measures closeness to the ideal singer (100 on every criterion) versus the worst (0 on every criterion).
   - The ideal is fixed, so each recording is scored on its own and new entries never reorder the others.
   - A likely score range comes from re-scoring random mixes of the song's phrases.
 
-## 3. Input / Output
+## 3. Methodology
 
-<p align="center">
-  <img src="docs/images/input-output.png" width="90%" alt="Input: an audio file. Output: 5 criterion scores, weighted into a TOPSIS score and a ranking">
-</p>
+<img src="docs/images/architecture.png" width="100%" alt="Methodology: a vocal recording is checked, analysed into vocal criteria, and ranked with TOPSIS">
 
 ## 4. Screenshots of the interface
 
