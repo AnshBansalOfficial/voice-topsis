@@ -32,7 +32,7 @@ Give it an audio file of someone singing a song, and it scores the singing on 5 
 
 ## 4. Screenshots of the interface
 
-<img src="docs/images/screens.png" width="100%" alt="Pick a contest, live analysis, result with voice profile, admin view">
+<img src="docs/images/interface-screens.png" width="100%" alt="Pick a contest, live analysis, result with voice profile, admin view">
 
 ## 5. Run locally
 
