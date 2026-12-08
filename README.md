@@ -1,4 +1,4 @@
-# Voice TOPSIS: TOPSIS Analysis of Vocals
+# TOPSIS Analysis of Vocals
 
 ## 1. Overview
 
