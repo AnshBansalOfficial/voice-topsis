@@ -1,0 +1,23 @@
+# local project notes (not part of the code)
+COGNI.md
+CLAUDE.md
+MAP.md
+research/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# local data and scripts: databases, voice recordings, logs, demo seeders
+backend/data/
+backend/local/
+*.db
+*.sqlite*
+*.log
+.env*
+# audio files
+*.wav
+*.webm
+*.m4a
+*.mp3
+*.ogg
+*.flac

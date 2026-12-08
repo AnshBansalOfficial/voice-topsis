@@ -1,0 +1,12 @@
+# torch==2.11.0 and torchaudio==2.11.0 come from the PyTorch CPU index first (see README)
+fastapi==0.165.2
+httpx==0.29.0
+librosa==1.0.1
+numpy==2.5.5
+pretty_midi==0.2.11.post0
+pytest==9.2.0
+python-multipart==0.0.34
+scipy==1.18.1
+soundfile==0.14.0
+torchcrepe==0.0.24
+uvicorn==0.56.0

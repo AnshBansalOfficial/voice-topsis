@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1960" height="700" viewBox="0 0 1960 700" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker></defs>
+<rect width="1960" height="700" fill="#fff"/>
+<rect x="30" y="190" width="330" height="110" rx="12" fill="#e3ecfd" stroke="#3b74e8" stroke-width="3"/>
+<text x="195" y="258" font-size="32" font-weight="700" fill="#1a49b8" text-anchor="middle">Reference melody</text>
+<rect x="30" y="370" width="330" height="110" rx="12" fill="#e4f4e3" stroke="#3a9e3c" stroke-width="3"/>
+<text x="195" y="438" font-size="32" font-weight="700" fill="#24802a" text-anchor="middle">Voice recording</text>
+<line x1="195" y1="480" x2="195" y2="570" stroke="#111" stroke-width="3" stroke-dasharray="10 8" marker-end="url(#arrow)"/>
+<rect x="30" y="576" width="330" height="90" rx="12" fill="#fff6e3" stroke="#eb9a14" stroke-width="3"/>
+<text x="195" y="633" font-size="30" font-weight="700" fill="#111" text-anchor="middle">Bad audio</text>
+<path d="M360,245 H384 Q400,245 400,261 V319 Q400,335 416,335 H434" fill="none" stroke="#111" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M360,425 H384 Q400,425 400,409 V351 Q400,335 416,335" fill="none" stroke="#111" stroke-width="3"/>
+<rect x="440" y="60" width="400" height="550" rx="14" fill="#f1e6fc" stroke="#9f6fd6" stroke-width="3"/>
+<text x="640" y="120" font-size="36" font-weight="700" fill="#111" text-anchor="middle">Vocal analysis</text>
+<rect x="465" y="155" width="350" height="100" rx="10" fill="#fff" stroke="#c7a5ec" stroke-width="2"/>
+<text x="640" y="215" font-size="30" font-weight="700" fill="#111" text-anchor="middle">Pitch tracking</text>
+<line x1="640" y1="255" x2="640" y2="296" stroke="#7d4cc0" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="465" y="300" width="350" height="100" rx="10" fill="#fff" stroke="#c7a5ec" stroke-width="2"/>
+<text x="640" y="360" font-size="30" font-weight="700" fill="#111" text-anchor="middle">Key + alignment</text>
+<line x1="640" y1="400" x2="640" y2="441" stroke="#7d4cc0" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="465" y="445" width="350" height="100" rx="10" fill="#fff" stroke="#c7a5ec" stroke-width="2"/>
+<text x="640" y="505" font-size="30" font-weight="700" fill="#111" text-anchor="middle">Note measuring</text>
+<line x1="840" y1="335" x2="896" y2="335" stroke="#111" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="900" y="110" width="320" height="450" rx="14" fill="#fff" stroke="#eb9a14" stroke-width="3"/>
+<text x="1060" y="175" font-size="36" font-weight="700" fill="#111" text-anchor="middle">Vocal criteria</text>
+<text x="935" y="250" font-size="30" font-weight="600" fill="#111" text-anchor="start">•  Intonation</text>
+<text x="935" y="312" font-size="30" font-weight="600" fill="#111" text-anchor="start">•  Key stability</text>
+<text x="935" y="374" font-size="30" font-weight="600" fill="#111" text-anchor="start">•  Rhythm</text>
+<text x="935" y="436" font-size="30" font-weight="600" fill="#111" text-anchor="start">•  Steady notes</text>
+<text x="935" y="498" font-size="30" font-weight="600" fill="#111" text-anchor="start">•  Vibrato</text>
+<line x1="1220" y1="335" x2="1276" y2="335" stroke="#111" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1280" y="255" width="300" height="160" rx="14" fill="#f1e6fc" stroke="#9f6fd6" stroke-width="3"/>
+<text x="1430" y="350" font-size="46" font-weight="800" fill="#111" text-anchor="middle">TOPSIS</text>
+<rect x="1280" y="530" width="300" height="100" rx="12" fill="#e3ecfd" stroke="#3b74e8" stroke-width="3"/>
+<text x="1430" y="592" font-size="32" font-weight="700" fill="#1a49b8" text-anchor="middle">Weights</text>
+<line x1="1430" y1="530" x2="1430" y2="421" stroke="#111" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="1580" y1="335" x2="1646" y2="335" stroke="#111" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1650" y="200" width="280" height="270" rx="14" fill="#eff9ed" stroke="#4fae52" stroke-width="3"/>
+<text x="1790" y="262" font-size="36" font-weight="700" fill="#111" text-anchor="middle">Result</text>
+<text x="1685" y="330" font-size="30" font-weight="600" fill="#111" text-anchor="start">•  Score</text>
+<text x="1685" y="385" font-size="30" font-weight="600" fill="#111" text-anchor="start">•  Rank</text>
+<text x="1685" y="440" font-size="30" font-weight="600" fill="#111" text-anchor="start">•  Shortlist</text>
+</svg>
