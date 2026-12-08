@@ -1,52 +1,82 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="540" viewBox="0 0 1640 540" font-family="Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="720" viewBox="0 0 1640 720" font-family="Helvetica, Arial, sans-serif">
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker></defs>
-<rect width="1640" height="540" fill="#fff"/>
-<rect x="30" y="30" width="360" height="64" rx="10" fill="#e4f4e3" stroke="#3a9e3c" stroke-width="3"/>
-<text x="210.0" y="73" font-size="32" font-weight="700" fill="#24802a" text-anchor="middle">Input</text>
-<rect x="30" y="114" width="360" height="396" rx="12" fill="#fff" stroke="#3a9e3c" stroke-width="3"/>
-<path d="M155,170 h70 l45,45 v145 h-115 z" fill="#f2faf1" stroke="#24802a" stroke-width="4" stroke-linejoin="round"/>
-<path d="M225,170 v45 h45" fill="none" stroke="#24802a" stroke-width="4" stroke-linejoin="round"/>
-<text x="210" y="440" font-size="38" font-weight="700" fill="#111" text-anchor="middle">Audio file</text>
-<line x1="396" y1="312" x2="462" y2="312" stroke="#111" stroke-width="3" marker-end="url(#arrow)"/>
-<rect x="470" y="30" width="600" height="64" rx="10" fill="#f1e6fc" stroke="#9f6fd6" stroke-width="3"/>
-<text x="770.0" y="73" font-size="32" font-weight="700" fill="#6a3aa8" text-anchor="middle">Output: 5 scores</text>
-<rect x="470" y="114" width="600" height="396" rx="12" fill="#fff" stroke="#9f6fd6" stroke-width="3"/>
-<text x="870" y="165" font-size="26" font-weight="700" fill="#555" text-anchor="middle">score</text>
-<text x="990" y="165" font-size="26" font-weight="700" fill="#555" text-anchor="middle">weight</text>
-<text x="500" y="230" font-size="32" font-weight="700" fill="#111" text-anchor="start">Intonation</text>
-<text x="870" y="230" font-size="32" font-weight="700" fill="#111" text-anchor="middle">82</text>
-<rect x="945" y="199" width="90" height="42" rx="21" fill="#e3ecfd" stroke="#3b74e8" stroke-width="2"/>
-<text x="990" y="229" font-size="26" font-weight="700" fill="#1a49b8" text-anchor="middle">45%</text>
-<text x="500" y="294" font-size="32" font-weight="700" fill="#111" text-anchor="start">Key stability</text>
-<text x="870" y="294" font-size="32" font-weight="700" fill="#111" text-anchor="middle">90</text>
-<rect x="945" y="263" width="90" height="42" rx="21" fill="#e3ecfd" stroke="#3b74e8" stroke-width="2"/>
-<text x="990" y="293" font-size="26" font-weight="700" fill="#1a49b8" text-anchor="middle">15%</text>
-<text x="500" y="358" font-size="32" font-weight="700" fill="#111" text-anchor="start">Rhythm</text>
-<text x="870" y="358" font-size="32" font-weight="700" fill="#111" text-anchor="middle">75</text>
-<rect x="945" y="327" width="90" height="42" rx="21" fill="#e3ecfd" stroke="#3b74e8" stroke-width="2"/>
-<text x="990" y="357" font-size="26" font-weight="700" fill="#1a49b8" text-anchor="middle">20%</text>
-<text x="500" y="422" font-size="32" font-weight="700" fill="#111" text-anchor="start">Steady notes</text>
-<text x="870" y="422" font-size="32" font-weight="700" fill="#111" text-anchor="middle">70</text>
-<rect x="945" y="391" width="90" height="42" rx="21" fill="#e3ecfd" stroke="#3b74e8" stroke-width="2"/>
-<text x="990" y="421" font-size="26" font-weight="700" fill="#1a49b8" text-anchor="middle">10%</text>
-<text x="500" y="486" font-size="32" font-weight="700" fill="#111" text-anchor="start">Vibrato</text>
-<text x="870" y="486" font-size="32" font-weight="700" fill="#111" text-anchor="middle">60</text>
-<rect x="945" y="455" width="90" height="42" rx="21" fill="#e3ecfd" stroke="#3b74e8" stroke-width="2"/>
-<text x="990" y="485" font-size="26" font-weight="700" fill="#1a49b8" text-anchor="middle">10%</text>
-<line x1="1076" y1="312" x2="1142" y2="312" stroke="#111" stroke-width="3" marker-end="url(#arrow)"/>
-<rect x="1150" y="30" width="460" height="64" rx="10" fill="#e3ecfd" stroke="#3b74e8" stroke-width="3"/>
-<text x="1380.0" y="73" font-size="32" font-weight="700" fill="#1a49b8" text-anchor="middle">Ranking (TOPSIS)</text>
-<rect x="1150" y="114" width="460" height="396" rx="12" fill="#fff" stroke="#3b74e8" stroke-width="3"/>
-<rect x="1180" y="175" width="400" height="74" rx="10" fill="#f6f8fd" stroke="#d5def3" stroke-width="2"/>
-<text x="1216" y="223" font-size="32" font-weight="800" fill="#111" text-anchor="middle">1</text>
-<text x="1254" y="223" font-size="32" font-weight="700" fill="#111" text-anchor="start">Singer A</text>
-<text x="1550" y="223" font-size="32" font-weight="700" fill="#111" text-anchor="end">91</text>
-<rect x="1180" y="275" width="400" height="74" rx="10" fill="#fff6e3" stroke="#eb9a14" stroke-width="3"/>
-<text x="1216" y="323" font-size="32" font-weight="800" fill="#111" text-anchor="middle">2</text>
-<text x="1254" y="323" font-size="32" font-weight="700" fill="#111" text-anchor="start">You</text>
-<text x="1550" y="323" font-size="32" font-weight="700" fill="#111" text-anchor="end">80</text>
-<rect x="1180" y="375" width="400" height="74" rx="10" fill="#f6f8fd" stroke="#d5def3" stroke-width="2"/>
-<text x="1216" y="423" font-size="32" font-weight="800" fill="#111" text-anchor="middle">3</text>
-<text x="1254" y="423" font-size="32" font-weight="700" fill="#111" text-anchor="start">Singer C</text>
-<text x="1550" y="423" font-size="32" font-weight="700" fill="#111" text-anchor="end">61</text>
+<rect width="1640" height="720" fill="#fff"/>
+<rect x="30" y="245" width="330" height="64" rx="10" fill="#e4f4e3" stroke="#3a9e3c" stroke-width="3"/>
+<text x="195.0" y="288" font-size="32" font-weight="700" fill="#24802a" text-anchor="middle">Input</text>
+<rect x="30" y="329" width="330" height="230" rx="12" fill="#fff" stroke="#3a9e3c" stroke-width="3"/>
+<rect x="63.5" y="412.35" width="7" height="15.299999999999999" rx="3.5" fill="#3a9e3c"/>
+<rect x="79.5" y="405.55" width="7" height="28.9" rx="3.5" fill="#3a9e3c"/>
+<rect x="95.5" y="396.2" width="7" height="47.6" rx="3.5" fill="#3a9e3c"/>
+<rect x="111.5" y="386.0" width="7" height="68.0" rx="3.5" fill="#3a9e3c"/>
+<rect x="127.5" y="398.75" width="7" height="42.5" rx="3.5" fill="#3a9e3c"/>
+<rect x="143.5" y="379.2" width="7" height="81.6" rx="3.5" fill="#3a9e3c"/>
+<rect x="159.5" y="390.25" width="7" height="59.5" rx="3.5" fill="#3a9e3c"/>
+<rect x="175.5" y="403.0" width="7" height="34.0" rx="3.5" fill="#3a9e3c"/>
+<rect x="191.5" y="382.6" width="7" height="74.8" rx="3.5" fill="#3a9e3c"/>
+<rect x="207.5" y="373.25" width="7" height="93.5" rx="3.5" fill="#3a9e3c"/>
+<rect x="223.5" y="392.8" width="7" height="54.4" rx="3.5" fill="#3a9e3c"/>
+<rect x="239.5" y="404.7" width="7" height="30.599999999999998" rx="3.5" fill="#3a9e3c"/>
+<rect x="255.5" y="388.55" width="7" height="62.9" rx="3.5" fill="#3a9e3c"/>
+<rect x="271.5" y="397.9" width="7" height="44.199999999999996" rx="3.5" fill="#3a9e3c"/>
+<rect x="287.5" y="408.1" width="7" height="23.8" rx="3.5" fill="#3a9e3c"/>
+<rect x="303.5" y="401.3" width="7" height="37.4" rx="3.5" fill="#3a9e3c"/>
+<rect x="319.5" y="411.5" width="7" height="17.0" rx="3.5" fill="#3a9e3c"/>
+<text x="195" y="530" font-size="34" font-weight="700" fill="#111" text-anchor="middle">Audio file</text>
+<line x1="366" y1="402" x2="432" y2="402" stroke="#111" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="440" y="30" width="620" height="64" rx="10" fill="#f1e6fc" stroke="#9f6fd6" stroke-width="3"/>
+<text x="750.0" y="73" font-size="32" font-weight="700" fill="#6a3aa8" text-anchor="middle">Output: 5 scores</text>
+<rect x="440" y="114" width="620" height="576" rx="12" fill="#fff" stroke="#9f6fd6" stroke-width="3"/>
+<text x="850" y="178" font-size="26" font-weight="700" fill="#555" text-anchor="middle">score</text>
+<text x="970" y="178" font-size="26" font-weight="700" fill="#555" text-anchor="middle">weight</text>
+<text x="470" y="262" font-size="34" font-weight="700" fill="#111" text-anchor="start">Intonation</text>
+<text x="850" y="262" font-size="34" font-weight="700" fill="#111" text-anchor="middle">82</text>
+<rect x="922" y="230" width="96" height="44" rx="22" fill="#e3ecfd" stroke="#3b74e8" stroke-width="2"/>
+<text x="970" y="262" font-size="27" font-weight="700" fill="#1a49b8" text-anchor="middle">45%</text>
+<text x="470" y="357" font-size="34" font-weight="700" fill="#111" text-anchor="start">Key stability</text>
+<text x="850" y="357" font-size="34" font-weight="700" fill="#111" text-anchor="middle">90</text>
+<rect x="922" y="325" width="96" height="44" rx="22" fill="#e3ecfd" stroke="#3b74e8" stroke-width="2"/>
+<text x="970" y="357" font-size="27" font-weight="700" fill="#1a49b8" text-anchor="middle">15%</text>
+<text x="470" y="452" font-size="34" font-weight="700" fill="#111" text-anchor="start">Rhythm</text>
+<text x="850" y="452" font-size="34" font-weight="700" fill="#111" text-anchor="middle">75</text>
+<rect x="922" y="420" width="96" height="44" rx="22" fill="#e3ecfd" stroke="#3b74e8" stroke-width="2"/>
+<text x="970" y="452" font-size="27" font-weight="700" fill="#1a49b8" text-anchor="middle">20%</text>
+<text x="470" y="547" font-size="34" font-weight="700" fill="#111" text-anchor="start">Steady notes</text>
+<text x="850" y="547" font-size="34" font-weight="700" fill="#111" text-anchor="middle">70</text>
+<rect x="922" y="515" width="96" height="44" rx="22" fill="#e3ecfd" stroke="#3b74e8" stroke-width="2"/>
+<text x="970" y="547" font-size="27" font-weight="700" fill="#1a49b8" text-anchor="middle">10%</text>
+<text x="470" y="642" font-size="34" font-weight="700" fill="#111" text-anchor="start">Vibrato</text>
+<text x="850" y="642" font-size="34" font-weight="700" fill="#111" text-anchor="middle">60</text>
+<rect x="922" y="610" width="96" height="44" rx="22" fill="#e3ecfd" stroke="#3b74e8" stroke-width="2"/>
+<text x="970" y="642" font-size="27" font-weight="700" fill="#1a49b8" text-anchor="middle">10%</text>
+<line x1="1066" y1="402" x2="1132" y2="402" stroke="#111" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="1140" y="30" width="470" height="64" rx="10" fill="#e3ecfd" stroke="#3b74e8" stroke-width="3"/>
+<text x="1375.0" y="73" font-size="32" font-weight="700" fill="#1a49b8" text-anchor="middle">Ranking (TOPSIS)</text>
+<rect x="1140" y="114" width="470" height="576" rx="12" fill="#fff" stroke="#3b74e8" stroke-width="3"/>
+<text x="1210" y="170" font-size="24" font-weight="700" fill="#555" text-anchor="middle">Rank</text>
+<text x="1270" y="170" font-size="24" font-weight="700" fill="#555" text-anchor="start">Singer</text>
+<text x="1564" y="170" font-size="24" font-weight="700" fill="#555" text-anchor="end">Score</text>
+<line x1="1164" y1="186" x2="1586" y2="186" stroke="#d5def3" stroke-width="2"/>
+<rect x="1164" y="202" width="422" height="80" rx="10" fill="#f6f8fd" stroke="#e3e8f4" stroke-width="2"/>
+<circle cx="1210" cy="242" r="25" fill="#f2c14e" stroke="#b8860b" stroke-width="3"/>
+<text x="1210" y="253" font-size="30" font-weight="800" fill="#111" text-anchor="middle">1</text>
+<text x="1270" y="254" font-size="32" font-weight="700" fill="#111" text-anchor="start">Singer A</text>
+<text x="1564" y="254" font-size="34" font-weight="800" fill="#1a49b8" text-anchor="end">91</text>
+<rect x="1164" y="298" width="422" height="80" rx="10" fill="#fff" stroke="#e3e8f4" stroke-width="2"/>
+<circle cx="1210" cy="338" r="25" fill="#d3d8e0" stroke="#8a93a3" stroke-width="3"/>
+<text x="1210" y="349" font-size="30" font-weight="800" fill="#111" text-anchor="middle">2</text>
+<text x="1270" y="350" font-size="32" font-weight="700" fill="#111" text-anchor="start">Singer B</text>
+<text x="1564" y="350" font-size="34" font-weight="800" fill="#1a49b8" text-anchor="end">86</text>
+<rect x="1164" y="394" width="422" height="80" rx="10" fill="#fff6e3" stroke="#eb9a14" stroke-width="3"/>
+<circle cx="1210" cy="434" r="25" fill="#e2a46a" stroke="#a0612b" stroke-width="3"/>
+<text x="1210" y="445" font-size="30" font-weight="800" fill="#111" text-anchor="middle">3</text>
+<text x="1270" y="446" font-size="32" font-weight="700" fill="#111" text-anchor="start">You</text>
+<text x="1564" y="446" font-size="34" font-weight="800" fill="#1a49b8" text-anchor="end">80</text>
+<rect x="1164" y="490" width="422" height="80" rx="10" fill="#fff" stroke="#e3e8f4" stroke-width="2"/>
+<text x="1210" y="541" font-size="30" font-weight="800" fill="#111" text-anchor="middle">4</text>
+<text x="1270" y="542" font-size="32" font-weight="700" fill="#111" text-anchor="start">Singer D</text>
+<text x="1564" y="542" font-size="34" font-weight="800" fill="#1a49b8" text-anchor="end">72</text>
+<rect x="1164" y="586" width="422" height="80" rx="10" fill="#f6f8fd" stroke="#e3e8f4" stroke-width="2"/>
+<text x="1210" y="637" font-size="30" font-weight="800" fill="#111" text-anchor="middle">5</text>
+<text x="1270" y="638" font-size="32" font-weight="700" fill="#111" text-anchor="start">Singer E</text>
+<text x="1564" y="638" font-size="34" font-weight="800" fill="#1a49b8" text-anchor="end">61</text>
 </svg>
