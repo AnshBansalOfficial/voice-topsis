@@ -25,7 +25,9 @@ Voice TOPSIS scores a sung recording on several vocal criteria and ranks singers
 
 ## 3. Input / Output
 
-<img src="docs/images/input-output.png" width="90%" alt="Input: an audio file. Output: 5 criterion scores, weighted into a TOPSIS score and a ranking">
+<p align="center">
+  <img src="docs/images/input-output.png" width="90%" alt="Input: an audio file. Output: 5 criterion scores, weighted into a TOPSIS score and a ranking">
+</p>
 
 ## 4. Screenshots of the interface
 
